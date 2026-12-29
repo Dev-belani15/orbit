@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ORBIT — Beyond the Blue</title><meta name="description" content="A scroll-driven flight through our Solar System and beyond, with an interactive atlas and science exhibits."><link rel="preload" href="/maps/earth.jpg" as="image"></head>
+<body><div id="sky"></div><div id="space"></div><div id="shade"></div>
+<header><button id="home" aria-label="Orbit home"><svg viewBox="0 0 52 44" width="50" fill="none" stroke="currentColor" stroke-width="2"><circle cx="26" cy="22" r="16"/><ellipse cx="26" cy="22" rx="26" ry="7" transform="rotate(-31 26 22)"/><circle cx="42" cy="7" r="2" fill="white"/></svg>ORBIT</button>
+<nav><button id="route" class="active">Journey</button><button data-view="atlas">Cosmic Atlas</button><button data-view="labs">Exhibits</button><button data-view="photos">Photo Archive</button></nav>
+<div class="tools"><button id="motion" aria-label="Pause motion" title="Pause motion"></button><button id="full" aria-label="Fullscreen" title="Fullscreen"></button><button id="menu" aria-label="Menu"></button></div></header>
+<main><section id="copy"></section><button id="marker"></button><button id="moon" aria-label="Explore the Moon"></button></main>
+<footer><button id="scroll"><i></i>Scroll to explore</button><div id="rail"></div><div id="step"><button id="prev" aria-label="Previous destination"></button><button id="next" aria-label="Next destination"></button></div></footer>
+<div id="intro"><button id="skip">Skip intro</button></div>
+<dialog></dialog><script type="module" src="/src/main.ts"></script></body></html>
