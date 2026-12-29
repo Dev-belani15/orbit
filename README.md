@@ -1,5 +1,7 @@
 # ORBIT — Beyond the Blue
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+
 **A cinematic, interactive space exploration experience and cosmic atlas.**
 
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=gsap&logoColor=black) ![Astronomy](https://img.shields.io/badge/Astronomy-Educational-2563EB)
@@ -49,3 +51,11 @@ This is an educational visualization project, not a precision mission-planning s
 See [MAPS.md](MAPS.md) for the Solar System Scope / INOVE CC BY 4.0 and NASA texture credits. The image archive retains source attribution. ORBIT is an independent project and is not affiliated with NASA.
 
 Created by [Dev Belani](https://github.com/Dev-belani15).
+
+## License and attribution
+
+Original source code and documentation: [MIT License](LICENSE). Planetary textures, photographs and third-party assets retain their own terms; see [NOTICE.md](NOTICE.md) and [MAPS.md](MAPS.md).
+
+## Project guidelines
+
+[Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
