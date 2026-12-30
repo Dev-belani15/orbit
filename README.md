@@ -8,6 +8,8 @@
 
 ORBIT turns astronomy into an immersive visual journey. Explore the Sun, planets, moons, deep-space phenomena, and human exploration through interactive graphics and editorial storytelling.
 
+**[Explore the live experience](https://orbit-tan-eight.vercel.app/)**
+
 ## Features
 
 - **Cinematic space journey** — travel through scenes and planetary environments with coordinated scroll motion.
